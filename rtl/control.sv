@@ -2,7 +2,7 @@ module control
   import typedefs::*;
 #(
   // Selects the TBEC-RSC encoder/decoder implementation:
-  //   0 = 2D2P4X, 1 = 4D4X, any other value = current (default) implementation.
+  //   0 = 2D2P4X (default), 1 = 4D4X, any other value = original TBEC-RSC implementation.
   parameter int TBEC_RSC_ALGORITHM = 0
 )
 (

@@ -1,5 +1,9 @@
 rtl/typedefs.sv
 rtl/tbec_rsc_encoder.sv
 rtl/tbec_rsc_decoder.sv
+rtl/tbec_rsc_2d2p4x_encoder.sv
+rtl/tbec_rsc_2d2p4x_decoder.sv
+rtl/tbec_rsc_4d4x_encoder.sv
+rtl/tbec_rsc_4d4x_decoder.sv
 rtl/control.sv
 rtl/top.sv
